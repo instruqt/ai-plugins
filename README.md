@@ -32,7 +32,7 @@ A collection of Claude Code plugins for building and managing Instruqt content.
 ### 2. Install a plugin
 
 ```
-/plugin install track@ai-plugin
+/plugin install track@ai-plugins
 ```
 
 Run `/reload-plugins` to activate.
